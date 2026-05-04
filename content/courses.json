@@ -1,0 +1,20 @@
+{
+    "courses": [
+        {
+            "path": "table-des-matières.md",
+            "id": "home"
+        },
+        {
+            "path": "01-risques.md"
+        },
+        {
+            "path": "02-sécurité-données.md"
+        },
+        {
+            "path": "03-sécurité-sql.md"
+        },
+        {
+            "path": "04-gestion-identites.md"
+        }
+    ]
+}

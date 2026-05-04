@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSec Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+    <div id="app">
+        <aside id="sidebar">
+            <div class="sidebar-header">
+                <span class="logo-mark" aria-hidden="true">CS</span>
+                <span>CyberSec <strong>Notes</strong></span>
+            </div>
+            <nav id="desktop-nav">
+                <ul id="menu-list"></ul>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="theme-toggle" aria-label="Changer de theme">
+                    <span class="theme-icon" aria-hidden="true"></span>
+                    <span>Mode sombre</span>
+                </button>
+            </div>
+        </aside>
+
+        <main id="content-area">
+            <header id="mobile-header">
+                <div class="header-left">
+                    <span class="logo-mark" aria-hidden="true">CS</span>
+                    <span>CyberSec</span>
+                </div>
+                <button id="menu-toggle" aria-label="Ouvrir le menu">
+                    <span class="hamburger" aria-hidden="true"></span>
+                </button>
+            </header>
+
+            <article id="markdown-container" class="glass-card">
+                <div id="loading-spinner">Chargement...</div>
+                <div id="content"></div>
+            </article>
+
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+        </main>
+
+        <nav id="mobile-nav"></nav>
+    </div>
+
+    <div id="menu-overlay" class="hidden">
+        <div class="overlay-content">
+            <div class="overlay-header">
+                <h3>Sommaire</h3>
+                <button id="close-menu" aria-label="Fermer le menu">x</button>
+            </div>
+            <ul id="overlay-list"></ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
